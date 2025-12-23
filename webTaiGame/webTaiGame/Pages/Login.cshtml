@@ -1,0 +1,28 @@
+﻿@page
+@model webTaiGame.Pages.LoginModel
+@{
+    ViewData["Title"] = "Đăng nhập";
+}
+
+<div class="container mt-5" style="max-width: 400px;">
+    <div class="card p-4 shadow">
+        <h3 class="text-center text-primary">🔐 Đăng nhập Admin</h3>
+
+        @if (!string.IsNullOrEmpty(Model.Msg))
+        {
+            <div class="alert alert-danger">@Model.Msg</div>
+        }
+
+        <form method="post">
+            <div class="mb-3">
+                <label>Tài khoản:</label>
+                <input type="text" asp-for="Username" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label>Mật khẩu:</label>
+                <input type="password" asp-for="Password" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Đăng Nhập</button>
+        </form>
+    </div>
+</div>

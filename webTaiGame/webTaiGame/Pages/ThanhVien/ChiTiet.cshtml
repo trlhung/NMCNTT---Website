@@ -1,0 +1,88 @@
+﻿@page
+@model webTaiGame.Pages.ThanhVien.ChiTietModel
+@{
+    ViewData["Title"] = "PROFILE: " + Model.SelectedMember.Mem_name;
+}
+
+<div class="container mt-4 mb-5">
+
+    <a href="/ThanhVien/Index" class="btn btn-light mb-4">◀ BACK TO TEAM</a>
+
+    <div class="nes-container dark p-0 overflow-hidden" style="border-color: #fff;">
+        <div class="row g-0">
+
+            <div class="col-md-5 bg-black border-end border-white p-4 d-flex flex-column align-items-center justify-content-center">
+                @{
+                    var linkAnh = string.IsNullOrEmpty(Model.SelectedMember.Mem_avatar)
+                    ? "https://placehold.co/400x400/000000/FFFFFF?text=NO+IMG"
+                    : Model.SelectedMember.Mem_avatar;
+                }
+                <img src="@linkAnh" class="w-100 mb-4"
+                     style="border: 4px solid #fff; box-shadow: 0 0 20px rgba(0, 204, 102, 0.4); aspect-ratio: 1/1; object-fit: cover;"
+                     onerror="this.src='https://placehold.co/400x400/000000/FFFFFF?text=ERROR'">
+
+                <div class="w-100 p-3 text-center" style="border: 2px dashed #00cc66; font-family: var(--font-term); color: #00cc66;">
+                    <p class="mb-0" style="font-size: 1.2rem;">ID: <span class="text-white">@Model.SelectedMember.MSSV</span></p>
+                </div>
+            </div>
+
+            <div class="col-md-7 p-5" style="background-color: #1a1a1a; color: #fff;">
+
+                <h1 class="pixel-font text-white mb-2" style="font-size: 2.5rem; text-shadow: 4px 4px 0 #006400;">
+                    @Model.SelectedMember.Mem_name
+                </h1>
+
+                <div class="mb-4" style="height: 4px; background: linear-gradient(90deg, #00cc66, transparent);"></div>
+
+                <div class="mb-5">
+                    <span class="text-secondary pixel-font small">CURRENT CLASS / ROLE:</span>
+                    <div class="mt-2">
+                        <span class="badge-pixel" style="background: #00cc66; font-size: 1.2rem; color: #000;">
+                            @Model.SelectedMember.Mem_role
+                        </span>
+                    </div>
+                </div>
+
+                <div class="row mb-5" style="font-family: var(--font-term); font-size: 1.3rem; color: #aaa;">
+                    <div class="col-6">
+                        <span>LEVEL:</span> <span class="text-warning">99</span>
+                    </div>
+                    <div class="col-6">
+                        <span>STATUS:</span> <span class="text-success blink">ONLINE</span>
+                    </div>
+                    <div class="col-12 mt-2">
+                        <div style="width: 100%; height: 10px; background: #333; border: 1px solid #555;">
+                            <div style="width: 85%; height: 100%; background: #00cc66;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                @if (HttpContext.Session.GetString("Role") == "Admin")
+                {
+                    <div class="mt-auto pt-4 border-top border-secondary">
+                        <p class="text-danger pixel-font small mb-2">⚠ ADMIN ZONE:</p>
+                        <div class="d-flex gap-2">
+                            <a href="/ThanhVien/SuaThanhVien?mssv=@Model.SelectedMember.MSSV"
+                               class="btn btn-warning w-50 text-black">
+                                ✎ EDIT DATA
+                            </a>
+
+                            <form method="post" asp-page-handler="Delete" asp-route-mssv="@Model.SelectedMember.MSSV" class="w-50"
+                                  onsubmit="return confirm('WARNING: KICK THIS MEMBER?');">
+                                <button type="submit" class="btn btn-danger w-100">
+                                    🗑️ KICK
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                }
+                else
+                {
+                    <button class="btn btn-primary w-100 pixel-font mt-auto">
+                        ✉ SEND MESSAGE
+                    </button>
+                }
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,118 @@
+﻿@page
+@model webTaiGame.Pages.IndexModel
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="text-center mb-5">
+    <h1 class="pixel-font text-white" style="text-shadow: 4px 4px 0 #ff0055; font-size: 2rem; line-height: 2;">
+        PRESS START TO PLAY
+    </h1>
+    <div class="blink text-warning" style="font-size: 1.5rem;">INSERT COIN...</div>
+</div>
+
+<div class="nes-container mb-5" style="background-color: #c0c0c0;">
+    <form method="get" class="row g-3 align-items-center">
+        <div class="col-md-5">
+            <label class="pixel-font small mb-2">KEYWORD:</label>
+            <input type="text" name="searchString" class="form-control" placeholder="SUPER MARIO...">
+        </div>
+        <div class="col-md-3">
+            <label class="pixel-font small mb-2">CATEGORY:</label>
+            <select name="genre" class="form-select">
+                <option value="">ALL SYSTEMS</option>
+                <option value="Hành động">ACTION</option>
+                <option value="Chiến thuật">STRATEGY</option>
+                <option value="Sinh tồn">SURVIVAL</option>
+                <option value="Đi cảnh">PLATFORMER</option>
+            </select>
+        </div>
+        <div class="col-md-4 d-flex gap-2 align-items-end">
+            <button type="submit" class="btn btn-warning w-100 h-100 mt-4">🔍 SEARCH</button>
+            <a href="/Index" class="btn btn-danger w-50 mt-4">✖</a>
+        </div>
+    </form>
+</div>
+
+<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+    <div class="col">
+        <div class="game-card">
+            <div style="border-bottom: 4px solid #000; background: #000; overflow: hidden; height: 180px; position: relative;">
+                <img src="https://placehold.co/400x300/000000/FFFFFF?text=X+O+LOGIC&font=mozart"
+                     class="w-100 h-100"
+                     style="object-fit: cover; image-rendering: pixelated;">
+                <span class="position-absolute top-0 end-0 bg-warning text-dark pixel-font px-2 py-1" style="font-size: 0.6rem;">NEW!</span>
+            </div>
+
+            <div class="p-3 d-flex flex-column h-100 bg-white">
+                <h5 class="pixel-font text-truncate mb-3" style="font-size: 0.8rem;" title="CARO (AI VS PLAYER)">
+                    CARO (AI MODE)
+                </h5>
+
+                <div class="text-center mb-3">
+                    <span class="badge-pixel">
+                        STRATEGY
+                    </span>
+                </div>
+
+                <div class="mt-auto">
+                    <a href="/OnWebGame/Caro/Index" class="btn btn-primary w-100 d-block mb-2 pixel-font">PRESS START</a>
+
+                    <button class="btn btn-secondary w-100 p-2 pixel-font" disabled style="opacity: 0.5;">BUILT-IN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (Model.DanhSachHienThi.Count > 0)
+    {
+        @foreach (var game in Model.DanhSachHienThi)
+        {
+            <div class="col">
+                <div class="game-card">
+                    <div style="border-bottom: 4px solid #000; background: #000; overflow: hidden; height: 180px;">
+                        @{
+                            var linkAnh = string.IsNullOrEmpty(game.Thumbnail)
+                            ? "https://placehold.co/400x300/000000/FFFFFF?text=NO+SIGNAL"
+                            : game.Thumbnail;
+                        }
+                        <img src="@linkAnh" class="w-100 h-100" style="object-fit: cover; image-rendering: pixelated;"
+                             onerror="this.src='https://placehold.co/400x300/000000/FFFFFF?text=ERROR'">
+                    </div>
+
+                    <div class="p-3 d-flex flex-column h-100 bg-white">
+                        <h5 class="pixel-font text-truncate mb-3" style="font-size: 0.8rem;" title="@game.GameName">
+                            @(string.IsNullOrEmpty(game.GameName) ? "UNKNOWN" : game.GameName)
+                        </h5>
+
+                        <div class="text-center mb-3">
+                            <span class="badge-pixel">
+                                @(string.IsNullOrEmpty(game.GameGenre) ? "RETRO" : game.GameGenre)
+                            </span>
+                        </div>
+
+                        <div class="mt-auto">
+                            <a href="/ChiTiet?id=@game.Id" class="btn btn-primary w-100 d-block mb-2">START</a>
+
+                            @if (HttpContext.Session.GetString("Role") == "Admin")
+                            {
+                                <div class="d-flex gap-2">
+                                    <a href="/SuaGame?id=@game.Id" class="btn btn-warning w-50 p-2">EDIT</a>
+                                    <form method="post" asp-page-handler="Delete" asp-route-id="@game.Id" class="w-50"
+                                          onsubmit="return confirm('DELETE DATA?');">
+                                        <button type="submit" class="btn btn-danger w-100 p-2">DEL</button>
+                                    </form>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+
+    @if (Model.DanhSachHienThi.Count == 0)
+    {
+    }
+</div>

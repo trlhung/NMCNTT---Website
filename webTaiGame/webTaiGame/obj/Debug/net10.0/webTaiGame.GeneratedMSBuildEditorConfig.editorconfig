@@ -1,0 +1,87 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = webTaiGame
+build_property.RootNamespace = webTaiGame
+build_property.ProjectDir = D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\NM CNTT\Web tải game\webTaiGame\webTaiGame
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/ChiTiet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2hpVGlldC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/DangGame.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGFuZ0dhbWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/OnWebGame/Caro/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT25XZWJHYW1lXENhcm9cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/SuaGame.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3VhR2FtZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/ThanhVien/ChiTiet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGhhbmhWaWVuXENoaVRpZXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/ThanhVien/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGhhbmhWaWVuXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/ThanhVien/SuaThanhVien.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGhhbmhWaWVuXFN1YVRoYW5oVmllbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/ThanhVien/ThemThanhVien.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGhhbmhWaWVuXFRoZW1UaGFuaFZpZW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/NM CNTT/Web tải game/webTaiGame/webTaiGame/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-t6w626yzr2

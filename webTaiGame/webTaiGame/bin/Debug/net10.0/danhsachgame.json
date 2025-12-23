@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1,
+    "GameName": "League of Legends",
+    "GameGenre": "Chi\u1EBFn thu\u1EADt",
+    "Thumbnail": "https://wallpapercave.com/wp/wp9173192.jpg",
+    "DownloadURL": "#",
+    "SystemReq": "Ram 4GB",
+    "Description": "Game Moba qu\u1ED1c d\u00E2n..."
+  },
+  {
+    "Id": 2,
+    "GameName": "Genshin Impact",
+    "GameGenre": "H\u00E0nh \u0111\u1ED9ng",
+    "Thumbnail": "https://img.olhardigital.com.br/wp-content/uploads/2021/08/Genshin-Impact.jpg",
+    "DownloadURL": null,
+    "SystemReq": "",
+    "Description": ""
+  },
+  {
+    "Id": 3,
+    "GameName": "Subnautica",
+    "GameGenre": "Sinh t\u1ED3n",
+    "Thumbnail": "https://hot.game/uploads/media/poster_game/0001/06/thumb_5455_poster_game_full.jpeg",
+    "DownloadURL": null,
+    "SystemReq": "",
+    "Description": ""
+  }
+]

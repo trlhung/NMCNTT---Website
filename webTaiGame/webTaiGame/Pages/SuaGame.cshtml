@@ -1,0 +1,51 @@
+﻿@page
+@model webTaiGame.Pages.SuaGameModel
+@{
+    ViewData["Title"] = "Sửa game";
+}
+
+<div class="container mt-4" style="max-width: 600px;">
+    <h2 class="text-center text-warning">✏️ CẬP NHẬT GAME</h2>
+
+    <form method="post" class="p-4 border rounded shadow-sm bg-white">
+
+        <input type="hidden" asp-for="GameCanSua.Id" />
+
+        <div class="mb-3">
+            <label>Tên Game:</label>
+            <input asp-for="GameCanSua.GameName" class="form-control" required />
+        </div>
+
+        <div class="mb-3">
+            <label>Thể loại:</label>
+            <select asp-for="GameCanSua.GameGenre" class="form-select">
+                <option value="Hành động">Hành động</option>
+                <option value="Chiến thuật">Chiến thuật</option>
+                <option value="Sinh tồn">Sinh tồn</option>
+                <option value="Đi cảnh">Đi cảnh</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label>Link Ảnh:</label>
+            <input asp-for="GameCanSua.Thumbnail" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Mô tả:</label>
+            <textarea asp-for="GameCanSua.Description" class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label>Cấu hình:</label>
+            <input asp-for="GameCanSua.SystemReq" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Link Tải:</label>
+            <input asp-for="GameCanSua.DownloadURL" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-warning w-100 fw-bold">💾 LƯU THAY ĐỔI</button>
+    </form>
+</div>

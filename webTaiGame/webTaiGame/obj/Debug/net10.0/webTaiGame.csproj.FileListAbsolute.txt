@@ -1,0 +1,198 @@
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.AssemblyInfoInputs.cache
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.AssemblyInfo.cs
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.csproj.CoreCompileInputs.cache
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.MvcApplicationPartsAssemblyInfo.cache
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.RazorAssemblyInfo.cache
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.RazorAssemblyInfo.cs
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\bin\Debug\net10.0\appsettings.Development.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\bin\Debug\net10.0\appsettings.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.staticwebassets.runtime.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.staticwebassets.endpoints.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.exe
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.deps.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.runtimeconfig.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.dll
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.pdb
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\scopedcss\bundle\webTaiGame.styles.css
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\scopedcss\projectbundle\webTaiGame.bundle.scp.css
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\jgwiwaa7nw-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\465okmnvv6-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\7ls61h2tbx-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\npit2jpwhp-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\amd9vz6yig-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\kpxgt2dqzc-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\mt91pwox67-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\p4qgi2vda2-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\380bnrmvmh-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\nc1ibf0riq-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\crmkmz5o7d-{0}-ub07r2b239-ub07r2b239.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\s0r1v5m5zb-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\0kbeheg3bi-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\8507rin72w-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\l5vk35js7q-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\7hpktu6zgj-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\dploawv2t0-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\chyqkz3ssr-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\y2sofo2gjk-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\s3myxj3nsv-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\gbzxm60qpe-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\o87pmqclz9-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\knd9lc297t-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\377v6128j0-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\a87wy7we6n-{0}-06098lyss8-06098lyss8.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\ikko0kzqv5-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\kh4tmf4smk-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\zur09o1aqv-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\hs0ovymk9g-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\0lmm5c3ttz-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\ny6l7px47o-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\xegwu5ihak-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\8ueja081k7-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\gczwuqfk50-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\yqie5eu6yo-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\wtyy14ucjg-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\rg5cezwxab-{0}-493y06b0oq-493y06b0oq.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\v2rjaem9j8-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\aclpvajmhl-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\0gumz1h83l-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\o1hs0hgnj2-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\e1a59mam8r-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\tk00t9hy68-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\9mq35xsjue-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\gmk9hfhnmg-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\43y68sx1ki-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\jkz1ztayv7-{0}-47otxtyo56-47otxtyo56.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\ng8pjj2cf9-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\4bv90hcac4-{0}-356vix0kms-356vix0kms.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\zue4bs2x2h-{0}-83jwlth58m-83jwlth58m.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\2t3d54phqf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\wl3xs7jjlm-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\y0e5y5gxpi-{0}-ag7o75518u-ag7o75518u.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\ovazxz8muo-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\s94c13iwep-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\lpjf75jblq-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\brnje9jk5d-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\hh26ldjdad-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\gttx3vfz9a-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\8jrqtta5h3-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\3zelb51x2k-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\zpufu33hhu-{0}-hfksnkw1v8-hfksnkw1v8.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\7dbth90r0n-{0}-hfksnkw1v8-hfksnkw1v8.gz
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.build.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.development.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\swae.build.ex.cache
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.dll
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\refint\webTaiGame.dll
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.pdb
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.genruntimeconfig.cache
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\ref\webTaiGame.dll
+D:\NM CNTT\New folder\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\cm0adk7lzn-{0}-n5zhk9js6u-n5zhk9js6u.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\appsettings.Development.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\appsettings.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.staticwebassets.endpoints.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.staticwebassets.runtime.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.exe
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.deps.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.runtimeconfig.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.dll
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\webTaiGame.pdb
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.AssemblyInfoInputs.cache
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.AssemblyInfo.cs
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.csproj.CoreCompileInputs.cache
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.MvcApplicationPartsAssemblyInfo.cache
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.RazorAssemblyInfo.cache
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.RazorAssemblyInfo.cs
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\scopedcss\bundle\webTaiGame.styles.css
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\scopedcss\projectbundle\webTaiGame.bundle.scp.css
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\jgwiwaa7nw-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\465okmnvv6-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\7ls61h2tbx-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\npit2jpwhp-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\amd9vz6yig-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\kpxgt2dqzc-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\mt91pwox67-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\p4qgi2vda2-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\380bnrmvmh-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\nc1ibf0riq-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\crmkmz5o7d-{0}-ub07r2b239-ub07r2b239.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\s0r1v5m5zb-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\0kbeheg3bi-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\8507rin72w-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\l5vk35js7q-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\7hpktu6zgj-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\dploawv2t0-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\chyqkz3ssr-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\y2sofo2gjk-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\s3myxj3nsv-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\gbzxm60qpe-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\o87pmqclz9-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\knd9lc297t-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\377v6128j0-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\a87wy7we6n-{0}-06098lyss8-06098lyss8.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\ikko0kzqv5-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\kh4tmf4smk-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\zur09o1aqv-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\hs0ovymk9g-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\0lmm5c3ttz-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\ny6l7px47o-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\xegwu5ihak-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\8ueja081k7-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\gczwuqfk50-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\yqie5eu6yo-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\wtyy14ucjg-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\rg5cezwxab-{0}-493y06b0oq-493y06b0oq.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\v2rjaem9j8-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\aclpvajmhl-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\0gumz1h83l-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\o1hs0hgnj2-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\e1a59mam8r-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\tk00t9hy68-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\9mq35xsjue-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\gmk9hfhnmg-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\43y68sx1ki-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\jkz1ztayv7-{0}-47otxtyo56-47otxtyo56.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\ng8pjj2cf9-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\4bv90hcac4-{0}-356vix0kms-356vix0kms.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\zue4bs2x2h-{0}-83jwlth58m-83jwlth58m.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\2t3d54phqf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\wl3xs7jjlm-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\y0e5y5gxpi-{0}-ag7o75518u-ag7o75518u.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\ovazxz8muo-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\s94c13iwep-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\lpjf75jblq-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\brnje9jk5d-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\hh26ldjdad-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\gttx3vfz9a-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\8jrqtta5h3-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\3zelb51x2k-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\zpufu33hhu-{0}-hfksnkw1v8-hfksnkw1v8.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\7dbth90r0n-{0}-hfksnkw1v8-hfksnkw1v8.gz
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.build.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.development.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\swae.build.ex.cache
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.dll
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\refint\webTaiGame.dll
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.pdb
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\webTaiGame.genruntimeconfig.cache
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\ref\webTaiGame.dll
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\danhsachgame.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\bin\Debug\net10.0\danhsachthanhvien.json
+D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\obj\Debug\net10.0\compressed\cm0adk7lzn-{0}-efs6mx6ota-efs6mx6ota.gz

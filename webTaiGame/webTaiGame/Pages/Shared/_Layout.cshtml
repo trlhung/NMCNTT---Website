@@ -1,0 +1,158 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - webTaiGame</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/webTaiGame.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="custom-navbar mb-4">
+            <div class="container">
+                <a class="navbar-brand-box" asp-page="/Index">
+                    <span>👾 FIT@HCMUS</span>
+                </a>
+
+                <div class="d-flex flex-grow-1">
+                    @{
+                        string currentPage = ViewContext.RouteData.Values["page"]?.ToString() ?? "";
+                        string homeActive = currentPage == "/Index" ? "active" : "";
+                        string teamActive = currentPage.StartsWith("/ThanhVien") ? "active" : "";
+                    }
+
+                    <div class="dropdown-container">
+                        <a class="custom-nav-link @teamActive" asp-page="/ThanhVien/Index">
+                            MEMBERS ▼
+                        </a>
+
+                        <div class="custom-dropdown">
+                            <div class="px-3 py-2 text-muted small pixel-font" style="background:#f8f9fa;">SELECT MEMBER:</div>
+
+                            @{
+                                var members = webTaiGame.Data.MemberData.GetMembers();
+                            }
+
+                            @foreach (var mem in members)
+                            {
+                                <a class="dropdown-item" href="/ThanhVien/ChiTiet?mssv=@mem.MSSV">
+                                    @mem.Mem_name
+                                </a>
+                            }
+
+                            <div class="border-top mt-2"></div>
+                            <a class="dropdown-item pixel-font text-primary small" href="/ThanhVien/Index">
+                                ➜ VIEW ALL MEMBERS
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center px-3">
+                    @{
+                        var role = Context.Session.GetString("Role");
+                    }
+                    @if (role == "Admin")
+                    {
+                        <a asp-page="/Login" class="btn btn-danger btn-sm pixel-font">LOGOUT</a>
+                    }
+                    else
+                    {
+                        <a asp-page="/Login" class="text-white text-decoration-none pixel-font small opacity-50">ADMIN LOGIN</a>
+                    }
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - webTaiGame - <a asp-area="" asp-page="/Privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+    @* nhạc nền *@
+    <div class="music-player-box nes-container is-dark">
+        <audio id="bgAudio" loop>
+            <source src="@Url.Content("~/BackgroundMusic/bg-music.mp3")" type="audio/mpeg">
+        </audio>
+
+        <div class="d-flex align-items-center gap-2">
+            <span class="pixel-font small" style="color: #00cc66;">♫ BGM:</span>
+            <button onclick="toggleMusic()" id="musicBtn" class="btn btn-sm btn-light pixel-font">
+                OFF 🔇
+            </button>
+            <input type="range" id="volControl" min="0" max="1" step="0.1" value="0.5"
+                   style="width: 60px; height: 10px;" onchange="setVolume(this.value)">
+        </div>
+    </div>
+
+    <script>
+        var audio = document.getElementById("bgAudio");
+        var btn = document.getElementById("musicBtn");
+
+        // Mặc định âm lượng 50%
+        audio.volume = 0.5;
+
+        function toggleMusic() {
+            if (audio.paused) {
+                audio.play().then(() => {
+                    btn.innerHTML = "ON 🔊";
+                    btn.classList.remove("btn-light");
+                    btn.classList.add("btn-success");
+                    // Lưu trạng thái vào bộ nhớ trình duyệt
+                    localStorage.setItem("musicPlaying", "true");
+                }).catch(error => {
+                    console.log("Trình duyệt chặn phát nhạc: " + error);
+                });
+            } else {
+                audio.pause();
+                btn.innerHTML = "OFF 🔇";
+                btn.classList.remove("btn-success");
+                btn.classList.add("btn-light");
+                localStorage.setItem("musicPlaying", "false");
+            }
+        }
+
+        function setVolume(val) {
+            audio.volume = val;
+        }
+
+        // Tự động kiểm tra trạng thái cũ để phát tiếp (Nếu trình duyệt cho phép)
+        window.onload = function() {
+            var shouldPlay = localStorage.getItem("musicPlaying");
+            if (shouldPlay === "true") {
+                // Thử phát nhạc, nhưng cần người dùng click 1 lần vào web trước đó
+                var playPromise = audio.play();
+                if (playPromise !== undefined) {
+                    playPromise.then(_ => {
+                        btn.innerHTML = "ON 🔊";
+                        btn.classList.remove("btn-light");
+                        btn.classList.add("btn-success");
+                    }).catch(error => {
+                        // Nếu bị chặn thì thôi, chờ người dùng bấm nút
+                        console.log("Cần click để phát nhạc");
+                    });
+                }
+            }
+        }
+    </script>
+</body>
+</html>

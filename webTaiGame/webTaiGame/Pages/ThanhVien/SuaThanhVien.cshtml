@@ -1,0 +1,33 @@
+﻿@page
+@model webTaiGame.Pages.ThanhVien.SuaThanhVienModel
+@{
+    ViewData["Title"] = "EDIT MEMBER";
+}
+
+<div class="container mt-4" style="max-width: 600px;">
+    <h2 class="text-center pixel-font text-warning mb-4">✎ UPDATE PERSONNEL</h2>
+
+    <div class="nes-container with-title">
+        <p class="title" style="background:#fff; padding:0 10px;">MODIFY FILE</p>
+        <form method="post">
+            <div class="mb-3">
+                <label class="pixel-font small">MSSV (LOCKED):</label>
+                <input asp-for="EditMem.MSSV" class="form-control" readonly style="background: #e0e0e0; cursor: not-allowed;" />
+            </div>
+
+            <div class="mb-3">
+                <label class="pixel-font small">FULL NAME:</label>
+                <input asp-for="EditMem.Mem_name" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label class="pixel-font small">ROLE / CLASS:</label>
+                <input asp-for="EditMem.Mem_role" class="form-control" />
+            </div>
+            <div class="mb-4">
+                <label class="pixel-font small">AVATAR URL:</label>
+                <input asp-for="EditMem.Mem_avatar" class="form-control" />
+            </div>
+            <button type="submit" class="btn btn-warning w-100 py-3 pixel-font">💾 OVERWRITE DATA</button>
+        </form>
+    </div>
+</div>

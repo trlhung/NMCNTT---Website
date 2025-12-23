@@ -1,0 +1,41 @@
+﻿@page
+@model webTaiGame.Pages.DangGameModel
+@{
+    ViewData["Title"] = "Đăng game mới";
+}
+
+<div class="container mt-4" style="max-width: 600px;">
+    <h2 class="text-center text-success">➕ ĐĂNG GAME MỚI</h2>
+    <form method="post" class="p-4 border rounded shadow-sm bg-white">
+        <div class="mb-3">
+            <label>Tên Game:</label>
+            <input asp-for="GameMoi.GameName" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label>Thể loại:</label>
+            <select asp-for="GameMoi.GameGenre" class="form-select">
+                <option value="Hành động">Hành động</option>
+                <option value="Chiến thuật">Chiến thuật</option>
+                <option value="Sinh tồn">Sinh tồn</option>
+                <option value="Đi cảnh">Đi cảnh</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label>Link Ảnh:</label>
+            <input asp-for="GameMoi.Thumbnail" class="form-control" />
+        </div>
+@*         <div class="mb-3">
+            <label>Mô tả:</label>
+            <textarea asp-for="GameMoi.Description" class="form-control"></textarea>
+        </div>
+        <div class="mb-3">
+            <label>Cấu hình:</label>
+            <input asp-for="GameMoi.SystemReq" class="form-control" />
+        </div> *@
+        <div class="mb-3">
+            <label>Link Tải:</label>
+            <input asp-for="GameMoi.DownloadURL" class="form-control" />
+        </div>
+        <button type="submit" class="btn btn-success w-100">Lưu Game</button>
+    </form>
+</div>

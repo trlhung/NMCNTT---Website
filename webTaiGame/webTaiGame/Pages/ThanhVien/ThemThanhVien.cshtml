@@ -1,0 +1,32 @@
+﻿@page
+@model webTaiGame.Pages.ThanhVien.ThemThanhVienModel
+@{
+    ViewData["Title"] = "ADD MEMBER";
+}
+
+<div class="container mt-4" style="max-width: 600px;">
+    <h2 class="text-center pixel-font text-success mb-4">✚ RECRUIT NEW MEMBER</h2>
+
+    <div class="nes-container with-title">
+        <p class="title" style="background:#fff; padding:0 10px;">PERSONNEL FILE</p>
+        <form method="post">
+            <div class="mb-3">
+                <label class="pixel-font small">MSSV (ID):</label>
+                <input asp-for="NewMem.MSSV" class="form-control" required type="number" />
+            </div>
+            <div class="mb-3">
+                <label class="pixel-font small">FULL NAME:</label>
+                <input asp-for="NewMem.Mem_name" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label class="pixel-font small">ROLE / CLASS:</label>
+                <input asp-for="NewMem.Mem_role" class="form-control" placeholder="e.g. Leader, Designer..." />
+            </div>
+            <div class="mb-4">
+                <label class="pixel-font small">AVATAR URL:</label>
+                <input asp-for="NewMem.Mem_avatar" class="form-control" placeholder="https://..." />
+            </div>
+            <button type="submit" class="btn btn-success w-100 py-3 pixel-font">💾 SAVE RECORD</button>
+        </form>
+    </div>
+</div>
