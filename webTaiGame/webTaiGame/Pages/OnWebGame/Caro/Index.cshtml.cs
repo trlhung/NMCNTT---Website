@@ -20,6 +20,39 @@ namespace webTaiGame.Pages.OnWebGame.Caro
         {
             Board = new int[15, 15];
         }
+        public IActionResult OnPostPlayTurn([FromBody] MoveData data)
+        {
+            int[,] tempBoard = new int[15, 15];
+            if (data.CurrentBoard != null)
+            {
+                for (int i = 0; i < 15; i++)
+                    for (int j = 0; j < 15; j++)
+                        if (i < data.CurrentBoard.Count && j < data.CurrentBoard[i].Count)
+                            tempBoard[i, j] = data.CurrentBoard[i][j];
+            }
+
+            if (CheckWin(tempBoard, Player, data.Row, data.Col))
+                return new JsonResult(new { win = true, message = "You are the Greatest!" });
+
+            tempBoard[data.Row, data.Col] = Player;
+
+            var aiMove = GetBestMove(tempBoard);
+
+            if (aiMove.MaxScore != int.MinValue)
+            {
+                tempBoard[aiMove.dr, aiMove.dc] = AI;
+                bool aiWin = CheckWin(tempBoard, AI, aiMove.dr, aiMove.dc);
+
+                return new JsonResult(new
+                {
+                    win = aiWin,
+                    message = aiWin ? "You lost, practice more Noob" : "",
+                    aiRow = aiMove.dr,
+                    aiCol = aiMove.dc
+                });
+            }
+            return new JsonResult(new { win = false });
+        }
 
         public bool CheckWin(int[,] board, int roleP, int Pr, int Pc)
         {
@@ -57,94 +90,11 @@ namespace webTaiGame.Pages.OnWebGame.Caro
             return count;
         }
 
-        private bool IsSafe(int[,] board, int roleP, int Pr, int Pc, int type)
-        // Kiem tra xem o hien tai co phai o dau tien cua 1 day khong
-        // Dung cho ham danh gia cua AI
-        {
-            switch (type)
-            {
-                case 0: // Check point huong sang phai
-                    if (Pc - 1 >= 0 && board[Pr, Pc - 1] == roleP) return false;
-                    return true;
-
-                case 1: // Check point huong xuong duoi
-                    if (Pr - 1 >= 0 && board[Pr - 1, Pc] == roleP) return false;
-                    return true;
-
-                case 2: // Check point cheo chinh (tren trai xuong phai)
-                    if (Pr - 1 >= 0 && Pc - 1 >= 0 && board[Pr - 1, Pc - 1] == roleP) return false;
-                    return true;
-
-                case 3: // Check point cheo phu (tren phai xuong trai)
-                    if (Pr - 1 >= 0 && Pc + 1 < board.GetLength(1) && board[Pr - 1, Pc + 1] == roleP) return false;
-                    return true;
-
-                default: return false;
-            }
-        }
-
         private bool IsOnBoard(int[,] board, int r, int c)
         {
             if (r >= 0 && c >= 0 && r <= board.GetLength(0) && c <= board.GetLength(1)) return true;
 
             return false;
-        }
-        private int GetScoreforOneRole(int[,] board, int roleP)
-        // Danh gia the co hien tai cua player hoac AI
-        {
-            int totalScore = 0;
-
-            for (int i = 0; i < board.GetLength(0); i++)
-            {
-                for (int j = 0; j < board.GetLength(1); j++)
-                {
-                    if (board[i, j] == roleP)
-                    {
-                        for (int type = 0; type < 4; type++)
-                        {
-                            if (IsSafe(board, roleP, i, j, type) == true)
-                            {
-                                int form = CountInDirection(board, roleP, i, j, dr[type], dc[type]) + 1;
-
-                                int blocked = 0;
-
-                                int headR = i - dr[type];
-                                int headC = j - dc[type];
-                                if (!IsOnBoard(board, headR, headC) || board[headR, headC] == -roleP)
-                                    blocked++;
-
-                                int tailR = i + form * dr[type];
-                                int tailC = j + form * dc[type];
-                                if (!IsOnBoard(board, tailR, tailC) || board[tailR, tailC] == -roleP)
-                                    blocked++;
-                              
-                                switch(blocked)
-                                {
-                                    case 0:
-                                        totalScore += (int)Math.Pow(10, form) + 1000;
-                                        break;
-
-                                    case 1:
-                                        totalScore += (int)Math.Pow(10, form) + 100;
-                                        break;
-
-                                    case 2:
-                                        break;
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-
-            return totalScore;
-        }
-        private int EvaluateBoard(int[,] board)
-        {
-            int Pscore = GetScoreforOneRole(board, -1);
-            int AIscore = GetScoreforOneRole(board, 1);
-
-            return AIscore - Pscore;
         }
         public (int minR, int minC, int maxR, int maxC) GetBoundingBox(int[,] board)
         // Tao 1 cai Bounding Box de gioi han 1 khu vuc nho vua du tren ban co ma
@@ -170,12 +120,63 @@ namespace webTaiGame.Pages.OnWebGame.Caro
 
             return (minR, minC, maxR, maxC);
         }
-        private (int score, int dr, int dc) GetBestMove(int[,] board)
+        private long[] ScoreConfig = { 0, 10, 100, 1000, 10000, 100000, 1000000 };
+        private long GetPointAtCell(int[,] board, int Pr, int Pc, int roleP)
+        // Tinh diem de danh gia the co hien tai
         {
-            (int score, int dr, int dc) bestSol = (int.MinValue, 0, 0);
+            long total = 0;
+
+            for (int i = 0; i < 4; i++)
+            {
+                int count = 1; // So quan hien co tao thanh 1 chuoi (tinh luon quan o o hien tai)
+                int blocked = 0; // So vi tri bi chan {0, 1, 2}
+
+                // Quet theo chieu duong
+                int tr = Pr + dr[i], tc = Pc + dc[i];
+                while (IsOnBoard(board, tr, tc) && board[tr, tc] == roleP)
+                {
+                    count++;
+                    tr += dr[i];
+                    tc += dc[i];
+                }
+                if (!IsOnBoard(board, tr, tc) || board[tr, tc] != 0) blocked++;
+
+                // Quet theo chieu am
+                tr = Pr - dr[i]; tc = Pc - dc[i];
+                while (IsOnBoard(board, tr, tc) && board[tr, tc] == roleP)
+                {
+                    count++;
+                    tr -= dr[i];
+                    tc -= dc[i];
+                }
+                if (!IsOnBoard(board, tr, tc) || board[tr, tc] != 0) blocked++;
+
+                // Tinh diem the co
+                if (blocked == 2) {
+                    if (count >= 5)
+                        total += ScoreConfig[5];
+                }
+                else
+                {
+                    int idx = count > 5 ? 5 : count; // Gan gia tri cho count theo logic count > 5 thi count = 5, con lai = count
+                    long score = ScoreConfig[idx];
+
+                    // Trong truong hop bi chan 1 dau thi the co bi giam 1 nua diem
+                    if (blocked == 1) score /= 2;
+
+                    total += score;
+                }
+            }
+            return total;
+        }
+        private (long MaxScore, int dr, int dc) GetBestMove(int[,] board)
+        {
+            long MaxScore = long.MinValue;
+            int moveR = -1, moveC = -1;
 
             var box = GetBoundingBox(board);
 
+            // Vung danh gia duoc mo rong 2 o moi chieu (neu co khoang trong)
             box.minR = Math.Max(0, box.minR - 2);
             box.minC = Math.Max(0, box.minC - 2);
             box.maxR = Math.Min(board.GetLength(0) - 1, box.maxR + 2);
@@ -185,59 +186,43 @@ namespace webTaiGame.Pages.OnWebGame.Caro
             {
                 for (int j = box.minC; j <= box.maxC; j++)
                 {
-                    if (board[i, j] == 0)
+                    if (board[i, j] == 0) // Xet o trong de thu cac case kha thi
                     {
-                        board[i, j] = 1;
-                        int bestMove = EvaluateBoard(board);
+                        // Diem tan cong neu AI danh vao o nay
+                        long attackScore = GetPointAtCell(board, i, j, AI);
+                        // Diem phong thu neu nguoi choi danh vao o nay
+                        long defenseScore = GetPointAtCell(board, i, j, Player);
 
-                        if (bestMove > bestSol.score)
+                        long currentScore = 0;
+
+                        // Cach danh gia dua tren muc do uu tien cua tung the co {Priority P[_]}
+                        // P[1] chac thang
+                        if (attackScore >= ScoreConfig[5]) currentScore = 200_000_000;
+
+                        // P[2] cuu thua
+                        else if (defenseScore >= ScoreConfig[5]) currentScore = 100_000_000;
+
+                        // P[3] tao Checkmate _XXX_
+                        else if (attackScore >= ScoreConfig[4]) currentScore = 50_000_000;
+
+                        // P[4] chan Checkmate
+                        else if (defenseScore >= ScoreConfig[4]) currentScore = 40_000_000;
+
+                        else currentScore = attackScore + (long)(defenseScore * 1.5);
+
+                        if (currentScore > MaxScore)
                         {
-                            bestSol.score = bestMove;
-                            bestSol.dr = i;
-                            bestSol.dc = j;
+                            MaxScore = currentScore;
+                            moveR = i;
+                            moveC = j;
                         }
-
-                        board[i, j] = 0;
                     }
                 }
             }
 
-            return bestSol;
+            return (MaxScore, moveR, moveC);
         }
 
-        public IActionResult OnPostPlayTurn([FromBody] MoveData data)
-        {
-            int[,] tempBoard = new int[15, 15];
-            if (data.CurrentBoard != null)
-            {
-                for (int i = 0; i < 15; i++)
-                    for (int j = 0; j < 15; j++)
-                        if (i < data.CurrentBoard.Count && j < data.CurrentBoard[i].Count)
-                            tempBoard[i, j] = data.CurrentBoard[i][j];
-            }
-
-            if (CheckWin(tempBoard, Player, data.Row, data.Col))
-                return new JsonResult(new { win = true, message = "You are the Greatest!" });
-
-            tempBoard[data.Row, data.Col] = Player;
-
-            var aiMove = GetBestMove(tempBoard);
-
-            if (aiMove.score != int.MinValue)
-            {
-                tempBoard[aiMove.dr, aiMove.dc] = AI;
-                bool aiWin = CheckWin(tempBoard, AI, aiMove.dr, aiMove.dc);
-
-                return new JsonResult(new
-                {
-                    win = aiWin,
-                    message = aiWin ? "You lost, practice more Noob" : "",
-                    aiRow = aiMove.dr,
-                    aiCol = aiMove.dc
-                });
-            }
-            return new JsonResult(new { win = false });
-        }
     }
     public class MoveData
     {

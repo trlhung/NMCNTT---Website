@@ -1,5 +1,3 @@
-wwwroot\Avatar\Hung.png
-wwwroot\BackgroundMusic\bg-music.mp3
 wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\js\site.js
@@ -63,6 +61,8 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\BackgroundMusic\bg-music.mp3
+wwwroot\Avatar\Hung.png
 D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\wwwroot\css\site.css
 D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\wwwroot\favicon.ico
 D:\NM CNTT\Web tải game\webTaiGame\webTaiGame\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css

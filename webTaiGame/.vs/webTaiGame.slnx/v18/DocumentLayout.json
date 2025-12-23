@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\NM CNTT\\Web t\u1EA3i game\\webTaiGame\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B91912B7-8E7E-1F66-EFF9-B66749177AC8}|webTaiGame\\webTaiGame.csproj|d:\\nm cntt\\web t\u1EA3i game\\webtaigame\\webtaigame\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B91912B7-8E7E-1F66-EFF9-B66749177AC8}|webTaiGame\\webTaiGame.csproj|solutionrelative:webtaigame\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B91912B7-8E7E-1F66-EFF9-B66749177AC8}|webTaiGame\\webTaiGame.csproj|d:\\nm cntt\\web t\u1EA3i game\\webtaigame\\webtaigame\\pages\\onwebgame\\caro\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B91912B7-8E7E-1F66-EFF9-B66749177AC8}|webTaiGame\\webTaiGame.csproj|solutionrelative:webtaigame\\pages\\onwebgame\\caro\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91912B7-8E7E-1F66-EFF9-B66749177AC8}|webTaiGame\\webTaiGame.csproj|d:\\nm cntt\\web t\u1EA3i game\\webtaigame\\webtaigame\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B91912B7-8E7E-1F66-EFF9-B66749177AC8}|webTaiGame\\webTaiGame.csproj|solutionrelative:webtaigame\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B91912B7-8E7E-1F66-EFF9-B66749177AC8}|webTaiGame\\webTaiGame.csproj|d:\\nm cntt\\web t\u1EA3i game\\webtaigame\\webtaigame\\pages\\onwebgame\\caro\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -22,17 +22,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NM CNTT\\Web t\u1EA3i game\\webTaiGame\\webTaiGame\\Pages\\Index.cshtml",
               "RelativeDocumentMoniker": "webTaiGame\\Pages\\Index.cshtml",
-              "ToolTip": "D:\\NM CNTT\\Web t\u1EA3i game\\webTaiGame\\webTaiGame\\Pages\\Index.cshtml*",
-              "RelativeToolTip": "webTaiGame\\Pages\\Index.cshtml*",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAwwHUAAAAGAAAAAAAAAA==",
+              "ToolTip": "D:\\NM CNTT\\Web t\u1EA3i game\\webTaiGame\\webTaiGame\\Pages\\Index.cshtml",
+              "RelativeToolTip": "webTaiGame\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwB0AAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-12-23T07:16:21.947Z",
               "EditorCaption": ""
@@ -47,18 +47,17 @@
               "RelativeToolTip": "webTaiGame\\Pages\\OnWebGame\\Caro\\Index.cshtml",
               "ViewState": "AgIAAI8AAAAAAAAAAAAAAJUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-23T06:58:00.764Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-23T06:58:00.764Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "D:\\NM CNTT\\Web t\u1EA3i game\\webTaiGame\\webTaiGame\\Pages\\OnWebGame\\Caro\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "webTaiGame\\Pages\\OnWebGame\\Caro\\Index.cshtml.cs",
               "ToolTip": "D:\\NM CNTT\\Web t\u1EA3i game\\webTaiGame\\webTaiGame\\Pages\\OnWebGame\\Caro\\Index.cshtml.cs",
               "RelativeToolTip": "webTaiGame\\Pages\\OnWebGame\\Caro\\Index.cshtml.cs",
-              "ViewState": "AgIAAOUAAAAAAAAAAAAcwPQAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAowLcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-22T03:56:52.816Z",
               "EditorCaption": ""
